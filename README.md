@@ -18,23 +18,23 @@ I hold a degree in Systems Analysis and Development and a technical qualificatio
 
 ## Data & AI Portfolio
 
-- [E-Commerce Sales Exploratory Data Analysis](https://github.com/matheus-martinez-oliveira/exploratory-data-analysis) — Python, Pandas, NumPy and Matplotlib; analysis of 541,909 real retail transaction lines, with automated tests and reproducible CI.
+- [E-Commerce Sales Exploratory Data Analysis](https://github.com/matheusmartinezai/exploratory-data-analysis) — Python, Pandas, NumPy and Matplotlib; analysis of 541,909 real retail transaction lines, with automated tests and reproducible CI.
 
-- [E-Commerce SQL Data Analytics](https://github.com/matheus-martinez-oliveira/sql-data-analytics) — MySQL 8, CTEs, window functions, RFM and logistics analysis on 99,441 real Olist orders, with reproducible CI.
+- [E-Commerce SQL Data Analytics](https://github.com/matheusmartinezai/sql-data-analytics) — MySQL 8, CTEs, window functions, RFM and logistics analysis on 99,441 real Olist orders, with reproducible CI.
 
-- [Customer Churn Prediction](https://github.com/matheus-martinez-oliveira/customer-churn-prediction) — Python, Scikit-learn, stratified cross-validation and classification on 7,043 IBM sample customers; held-out ROC-AUC 0.8419.
+- [Customer Churn Prediction](https://github.com/matheusmartinezai/customer-churn-prediction) — Python, Scikit-learn, stratified cross-validation and classification on 7,043 IBM sample customers; held-out ROC-AUC 0.8419.
 
-- [Generative AI Assistant](https://github.com/matheus-martinez-oliveira/generative-ai-assistant) — Python, Streamlit, lexical RAG, optional LLM API, citation validation and automated retrieval evaluation.
+- [Generative AI Assistant](https://github.com/matheusmartinezai/generative-ai-assistant) — Python, Streamlit, lexical RAG, optional LLM API, citation validation and automated retrieval evaluation.
 
-- [AI Automation Pipeline](https://github.com/matheus-martinez-oliveira/ai-automation-pipeline) — Python, support-ticket triage, optional LLM suggestions, human-review flags and automated reporting.
+- [AI Automation Pipeline](https://github.com/matheusmartinezai/ai-automation-pipeline) — Python, support-ticket triage, optional LLM suggestions, human-review flags and automated reporting.
 
 ## Academic Projects
 
-- [Inventory Management System with Python](https://github.com/matheus-martinez-oliveira/inventory-management-python)
-- [Digital Workout Management System](https://github.com/matheus-martinez-oliveira/workout-management-web)
-- [Cultural Events Platform Prototype](https://github.com/matheus-martinez-oliveira/cultural-events-prototype)
-- [Financial Transfers and Account Statements with Node.js, Express and MySQL](https://github.com/matheus-martinez-oliveira/financial-transfer-api)
-- [E-commerce Usability Review and IT Infrastructure Proposal](https://github.com/matheus-martinez-oliveira/academic-usability-infrastructure)
+- [Inventory Management System with Python](https://github.com/matheusmartinezai/inventory-management-python)
+- [Digital Workout Management System](https://github.com/matheusmartinezai/workout-management-web)
+- [Cultural Events Platform Prototype](https://github.com/matheusmartinezai/cultural-events-prototype)
+- [Financial Transfers and Account Statements with Node.js, Express and MySQL](https://github.com/matheusmartinezai/financial-transfer-api)
+- [E-commerce Usability Review and IT Infrastructure Proposal](https://github.com/matheusmartinezai/academic-usability-infrastructure)
 
 ## Currently Learning
 
@@ -44,4 +44,4 @@ I hold a degree in Systems Analysis and Development and a technical qualificatio
 
 ## Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/matheus-martinez-oliveira/)
+[LinkedIn](https://www.linkedin.com/in/matheusmartinezai/)
