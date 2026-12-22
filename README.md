@@ -4,7 +4,7 @@
 
 ## About Me
 
-I hold a degree in Systems Analysis and Development and a technical qualification in Information Technology. I am seeking an entry-level opportunity in Data and Artificial Intelligence, with interests in Data Analytics, Machine Learning, Generative AI and Intelligent Automation. My GitHub portfolio includes five academic projects and five AI-assisted educational Data and AI projects.
+I hold a degree in Systems Analysis and Development and a technical qualification in Information Technology. I am seeking an entry-level opportunity in Data and Artificial Intelligence, with interests in Data Analytics, Machine Learning, Generative AI and Intelligent Automation. My GitHub portfolio includes six academic projects and five AI-assisted educational Data and AI projects.
 
 ## Technical Skills
 
@@ -35,6 +35,7 @@ I hold a degree in Systems Analysis and Development and a technical qualificatio
 - [Digital Workout Management System](https://github.com/matheus-martinez-oliveira/workout-management-web)
 - [Cultural Events Platform Prototype](https://github.com/matheus-martinez-oliveira/cultural-events-prototype)
 - [Financial Transfer REST API](https://github.com/matheus-martinez-oliveira/financial-transfer-api)
+- [E-commerce Usability Review and IT Infrastructure Proposal](https://github.com/matheus-martinez-oliveira/academic-usability-infrastructure)
 
 ## Currently Learning
 
